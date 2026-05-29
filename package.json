@@ -1,0 +1,22 @@
+{
+  "name": "discord-wishlist",
+  "version": "1.0.0",
+  "description": "A friendly Discord wishlist bot by BokuLabs.",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "node app.js"
+  },
+  "keywords": [
+    "discord",
+    "wishlist",
+    "bot",
+    "bokolabs"
+  ],
+  "author": "BokuLabs",
+  "license": "MIT",
+  "dependencies": {
+    "discord.js": "^14.14.1",
+    "dotenv": "^16.4.5"
+  }
+}
