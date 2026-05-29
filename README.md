@@ -1,8 +1,8 @@
-# Boku Assistant
+# Bot Discord Assistant
 
 A friendly Discord wishlist bot by **BokuLabs**.
 
-Boku Assistant helps couples, friends, or private communities save shared wishlists directly from Discord chat. It can store food spots, cafés, travel plans, hotels, and random ideas, then organize them by city.
+Bot Discord Assistant helps couples, friends, or private communities save shared wishlists directly from Discord chat. It can store food spots, cafés, travel plans, hotels, and random ideas, then organize them by city.
 
 ## Features
 
